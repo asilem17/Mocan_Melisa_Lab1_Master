@@ -2,7 +2,7 @@
 
 namespace Mocan_Melisa_Lab1_Master.Controllers
 {
-    public class Tema : Controller
+    public class TemaController : Controller
     {
         public string Index()
         {
